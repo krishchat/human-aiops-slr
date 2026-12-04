@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it together with the article."
+type: dataset
+title: "The measurement gap in generative-AI adoption: protocol, logs, extraction data and code for a systematic review"
+version: "1.1"
+date-released: "2026-12-03"
+doi: 10.5281/zenodo.24146310
+repository-code: "https://github.com/krishchat/human-aiops-slr"
+license:
+  - CC-BY-4.0
+  - MIT
+authors:
+  - family-names: Bandopadhyay
+    given-names: Sarthak Saptarshi
+    affiliation: Independent researcher
+  - family-names: Chatterjee
+    given-names: Krishnendu
+    affiliation: Independent researcher
+    orcid: "https://orcid.org/0009-0009-6321-9468"
+keywords:
+  - systematic literature review
+  - generative AI
+  - software engineering
+  - developer productivity
+  - AIOps
+  - replication package

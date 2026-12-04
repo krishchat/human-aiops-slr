@@ -1,0 +1,277 @@
+{
+  "A": {
+    "n": 240,
+    "kappa_SSB_KC": 0.957,
+    "agree_SSB_KC": 236,
+    "kappa_SSB_recorded": 0.836,
+    "kappa_KC_recorded": 0.858,
+    "agree_SSB_recorded": 225,
+    "agree_KC_recorded": 227,
+    "recorded_exclude_both_authors_include": [
+      "R0038",
+      "R0866",
+      "R0122",
+      "R1572",
+      "S0062",
+      "R1251",
+      "R1523"
+    ],
+    "recorded_include_both_authors_exclude": [
+      "R0173",
+      "R0951",
+      "R0345",
+      "R0354",
+      "R1081"
+    ],
+    "by_stratum": {
+      "database/abstract": {
+        "n": 80,
+        "SSB_KC": 78,
+        "SSB_recorded": 68,
+        "KC_recorded": 70
+      },
+      "database/rule": {
+        "n": 40,
+        "SSB_KC": 39,
+        "SSB_recorded": 39,
+        "KC_recorded": 40
+      },
+      "database/title": {
+        "n": 80,
+        "SSB_KC": 80,
+        "SSB_recorded": 79,
+        "KC_recorded": 79
+      },
+      "snowball/abstract": {
+        "n": 22,
+        "SSB_KC": 22,
+        "SSB_recorded": 21,
+        "KC_recorded": 21
+      },
+      "snowball/title": {
+        "n": 18,
+        "SSB_KC": 17,
+        "SSB_recorded": 18,
+        "KC_recorded": 17
+      }
+    }
+  },
+  "B": {
+    "reports_checked": 162,
+    "full_text_read_Y": 0,
+    "full_text_read_N": 194,
+    "disagree_with_recorded": [
+      {
+        "ID": "R0846",
+        "Reviewer": "SSB",
+        "Recorded decision": "exclude",
+        "Recorded code": "E5",
+        "Corrected decision": "exclude"
+      },
+      {
+        "ID": "R0916",
+        "Reviewer": "SSB",
+        "Recorded decision": "exclude",
+        "Recorded code": "E5",
+        "Corrected decision": "include"
+      },
+      {
+        "ID": "R1536",
+        "Reviewer": "SSB",
+        "Recorded decision": "include",
+        "Recorded code": NaN,
+        "Corrected decision": "exclude"
+      },
+      {
+        "ID": "S0016",
+        "Reviewer": "SSB",
+        "Recorded decision": "exclude",
+        "Recorded code": "E3",
+        "Corrected decision": "exclude"
+      },
+      {
+        "ID": "S0133",
+        "Reviewer": "KC",
+        "Recorded decision": "exclude",
+        "Recorded code": "E5",
+        "Corrected decision": "exclude"
+      }
+    ],
+    "overlap_n": 32,
+    "overlap_agree": 32
+  },
+  "C": {
+    "n": 14,
+    "retrieved_now": 6,
+    "new_decisions": [
+      {
+        "ID": "R0737",
+        "Study": "Hicks et al. (2024)",
+        "Your decision": "exclude",
+        "Reviewer": "SSB"
+      },
+      {
+        "ID": "S0113",
+        "Study": "Ugochukwu et al. (2026)",
+        "Your decision": "include",
+        "Reviewer": "SSB"
+      },
+      {
+        "ID": "S0152",
+        "Study": "Mateji\u0107 et al. (2025)",
+        "Your decision": "include",
+        "Reviewer": "SSB"
+      },
+      {
+        "ID": "R0949",
+        "Study": "MISHRA (2025)",
+        "Your decision": "exclude",
+        "Reviewer": "KC"
+      },
+      {
+        "ID": "R1098",
+        "Study": "Edwards and Appiah (2026)",
+        "Your decision": "exclude",
+        "Reviewer": "KC"
+      },
+      {
+        "ID": "S0157",
+        "Study": "Ceccucci et al. (2025)",
+        "Your decision": "include",
+        "Reviewer": "KC"
+      }
+    ]
+  },
+  "D": {
+    "studies_checked": 128,
+    "rows_checked": 154,
+    "fields": {
+      "Venue / type": 16,
+      "AI capability": 0,
+      "Setting / participants": 4,
+      "Outcomes measured": 0,
+      "Reported effect": 4,
+      "Human-centered finding": 9,
+      "RQ": 0,
+      "DOI / arXiv": 1
+    },
+    "fields_wrong_total": 34,
+    "fields_checked_total": 1232,
+    "rows_with_any_correction": 32,
+    "overlap_n": 26,
+    "overlap_flag_agreement": 200,
+    "overlap_flag_total": 208
+  },
+  "E": {
+    "studies_checked": 128,
+    "items_changed_vs_recorded": 46,
+    "items_total": 1848,
+    "rows_with_any_change": 30,
+    "rating_changes": [
+      {
+        "ID": "R0014",
+        "Reviewer": "SSB",
+        "Rating": "Unverified",
+        "Your rating": "Low"
+      },
+      {
+        "ID": "R0154",
+        "Reviewer": "SSB",
+        "Rating": "Unverified",
+        "Your rating": "High"
+      },
+      {
+        "ID": "S0018",
+        "Reviewer": "SSB",
+        "Rating": "High",
+        "Your rating": "Medium"
+      },
+      {
+        "ID": "S0025",
+        "Reviewer": "SSB",
+        "Rating": "High",
+        "Your rating": "Medium"
+      },
+      {
+        "ID": "R0027",
+        "Reviewer": "KC",
+        "Rating": "Unverified",
+        "Your rating": "High"
+      },
+      {
+        "ID": "R0034",
+        "Reviewer": "KC",
+        "Rating": "Unverified",
+        "Your rating": "High"
+      },
+      {
+        "ID": "R0154",
+        "Reviewer": "KC",
+        "Rating": "Unverified",
+        "Your rating": "High"
+      },
+      {
+        "ID": "S0029",
+        "Reviewer": "KC",
+        "Rating": "High",
+        "Your rating": "Medium"
+      },
+      {
+        "ID": "S0035",
+        "Reviewer": "KC",
+        "Rating": "High",
+        "Your rating": "Medium"
+      }
+    ],
+    "overlap_n": 26,
+    "overlap_item_agreement": 302,
+    "overlap_items": 312,
+    "overlap_kappa_by_item": {
+      "Design": 0.953,
+      "Setting": 0.895,
+      "Population": 0.931,
+      "Operations": 1.0,
+      "Regulated": 1.0,
+      "Q1": null,
+      "Q2": 1.0,
+      "Q3": 1.0,
+      "Q4": 0.898,
+      "Q5": 0.764,
+      "Q6": 0.844,
+      "Outcomes": 0.955
+    }
+  },
+  "F": {
+    "refs_checked": 157,
+    "by_list": {
+      "Included": 128,
+      "Main": 29
+    },
+    "corrected": 35,
+    "corrected_by_list": {
+      "Included": 29,
+      "Main": 6
+    }
+  },
+  "G": {
+    "claims_checked": 32,
+    "not_supported_or_uncheckable": [
+      "C007",
+      "C011",
+      "C019",
+      "C024"
+    ],
+    "rewording_proposed": [
+      "C017",
+      "C002",
+      "C008",
+      "C012",
+      "C014",
+      "C016",
+      "C022",
+      "C024",
+      "C026",
+      "C028"
+    ]
+  }
+}

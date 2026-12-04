@@ -1,0 +1,161 @@
+{
+ "prisma": {
+  "Identified: ACM Digital Library": 130,
+  "Identified: IEEE Xplore": 558,
+  "Identified: Scopus substitute (OpenAlex 949 + DBLP 7)": 956,
+  "Identified: arXiv": 231,
+  "TOTAL identified": 1875,
+  "After de-duplication": 1585,
+  "After title/abstract screening": 119,
+  "Included after full-text screening": 84,
+  "Added by snowballing": 60,
+  "Added from other sources (METR)": 1,
+  "TOTAL included": 145,
+  "Detail: duplicates removed": 290,
+  "Detail: excluded by metadata rule": 496,
+  "Detail: excluded on title": 900,
+  "Detail: excluded on abstract": 70,
+  "Detail: database reports assessed": 113,
+  "Detail: database reports excluded at full text": 29,
+  "Detail: database reports not retrieved": 6,
+  "Detail: snowball candidates screened": 158,
+  "Detail: snowball reports sought": 75,
+  "Detail: snowball reports assessed": 72,
+  "Detail: snowball reports excluded at full text": 12,
+  "Detail: snowball reports not retrieved": 3
+ },
+ "extraction_status": {
+  "AI-assisted extraction": 127,
+  "AI-drafted extraction": 10,
+  "AI-assisted extraction from full text (Claude in Chrome)": 8
+ },
+ "verified_by": {
+  "SSB": 51,
+  "KC": 51,
+  "SSB and KC": 26
+ },
+ "changes": 155,
+ "evidence": {
+  "n": 145,
+  "design": {
+   "Controlled experiment or randomized trial": {
+    "n": 15,
+    "High": 12,
+    "Medium": 3,
+    "Low": 0,
+    "Unverified": 0
+   },
+   "Field or longitudinal study with measured data": {
+    "n": 4,
+    "High": 3,
+    "Medium": 1,
+    "Low": 0,
+    "Unverified": 0
+   },
+   "Survey": {
+    "n": 32,
+    "High": 26,
+    "Medium": 5,
+    "Low": 1,
+    "Unverified": 0
+   },
+   "Interviews, focus groups, or observation": {
+    "n": 35,
+    "High": 31,
+    "Medium": 3,
+    "Low": 1,
+    "Unverified": 0
+   },
+   "Mixed methods": {
+    "n": 33,
+    "High": 25,
+    "Medium": 6,
+    "Low": 2,
+    "Unverified": 0
+   },
+   "Analysis of repositories or public posts": {
+    "n": 19,
+    "High": 18,
+    "Medium": 1,
+    "Low": 0,
+    "Unverified": 0
+   },
+   "Experience report or self-evaluated case": {
+    "n": 7,
+    "High": 0,
+    "Medium": 5,
+    "Low": 2,
+    "Unverified": 0
+   }
+  },
+  "rating": {
+   "Medium": 24,
+   "High": 115,
+   "Low": 6
+  },
+  "outcomes": {
+   "Adoption or patterns of use": 75,
+   "Perceived productivity or usefulness": 42,
+   "Trust or reliance": 29,
+   "Experience, wellbeing, identity, or cognitive load": 27,
+   "Measured code quality or security": 19,
+   "Review or verification work": 19,
+   "Measured activity or throughput": 12,
+   "Measured task time": 10,
+   "Coordination or collaboration": 7,
+   "Delivery or operations metrics": 2
+  },
+  "any_measured": 32,
+  "experiments_and_field": 19,
+  "survey_interview_mixed": 100,
+  "population": {
+   "PRO": 110,
+   "MIXED": 18,
+   "PUBLIC": 17
+  },
+  "setting": {
+   "COMPANY": 42,
+   "ONLINE": 55,
+   "MULTI": 23,
+   "LAB": 9,
+   "OSS": 15,
+   "NR": 1
+  },
+  "operations": {
+   "N": 141,
+   "Y": 2,
+   "P": 2
+  },
+  "operations_studies": [
+   "Alsubaie and Alharbi (2026)",
+   "Costa et al. (2025)",
+   "Karuppuchamy (2026)",
+   "Singh (2025)"
+  ],
+  "regulated": 9,
+  "preprints": 17,
+  "since_2025": 107,
+  "items_yes": {
+   "Q1": 145,
+   "Q2": 124,
+   "Q3": 106,
+   "Q4": 102,
+   "Q5": 112,
+   "Q6": 99
+  },
+  "items_not_independent": 46,
+  "low": [
+   "Bird et al. (2022)",
+   "Gon\u00e7alves and Gon\u00e7alves (2024)",
+   "Koripalli (2025)",
+   "Murillo et al. (2024)",
+   "Omidvar-Tehrani et al. (2024)",
+   "Singh (2025)"
+  ],
+  "unverified": [],
+  "delivery": [
+   "Karuppuchamy (2026)",
+   "Singh (2025)"
+  ]
+ }
+}

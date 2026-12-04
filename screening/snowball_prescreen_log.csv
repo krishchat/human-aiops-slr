@@ -1,0 +1,159 @@
+snowball_id,route,doi,year,title,decision,code,basis,note
+S0001,backward:3,10.1191/1478088706qp063oa,2006,Using thematic analysis in psychology,exclude,E1,title,
+S0002,backward:3,10.1177/1525822x05279903,2005,How Many Interviews Are Enough?,exclude,E1,title,
+S0003,backward:4,10.1518/hfes.46.1.50.30392,2004,Trust in Automation: Designing for Appropriate Reliance,exclude,E1,title,also before the 2015 limit
+S0004,backward:3,10.1007/s10664-008-9102-8,2008,Guidelines for conducting and reporting case study research in software engineering,exclude,E1,title,
+S0005,backward:3,10.1145/3290605.3300233,2019,Guidelines for Human-AI Interaction,exclude,E1,title,
+S0006,backward:3,10.1016/j.jbusres.2016.03.049,2016,The elephant in the room: Predictive performance of PLS models,exclude,E1,title,no abstract in OpenAlex
+S0007,backward:3,10.1007/978-1-84800-044-5_11,2007,Selecting Empirical Methods for Software Engineering Research,exclude,E1,title,no abstract in OpenAlex
+S0008,backward:5,10.1145/3695988,2024,Large Language Models for Software Engineering: A Systematic Literature Review,exclude,E4,title,
+S0009,backward:4,10.1109/esem.2011.36,2011,Recommended Steps for Thematic Synthesis in Software Engineering,exclude,E1,title,
+S0010,backward:12,10.1145/3491101.3519665,2022,Expectation vs. Experience: Evaluating the Usability of Code Generation Tools Powered by Large Language Models,pass_to_full_text,,abstract,
+S0011,backward:3,10.1109/icse-fose59343.2023.00008,2023,Large Language Models for Software Engineering: Survey and Open Problems,exclude,E4,title,
+S0012,backward:4,10.1109/sp46214.2022.9833571,2022,Asleep at the Keyboard? Assessing the Security of GitHub Copilot’s Code Contributions,exclude,E2,title,
+S0013,backward:7,10.1145/3586030,2023,Grounded Copilot: How Programmers Interact with Code-Generating Models,pass_to_full_text,,abstract,
+S0014,backward:7,10.1016/j.jss.2023.111734,2023,GitHub Copilot AI pair programmer: Asset or Liability?,exclude,E2,title,no abstract in OpenAlex
+S0015,backward:3,10.1007/s10664-021-10072-8,2022,Sampling in software engineering research: a critical review and guidelines,exclude,E1,title,no abstract in OpenAlex
+S0016,backward:3,10.1145/3597503.3639187,2024,Using an LLM to Help With Code Understanding,pass_to_full_text,,abstract,
+S0017,backward:6,10.1109/ms.2023.3265877,2023,Generative AI for Software Practitioners,exclude,E5,title,
+S0018,backward:3,10.48550/arxiv.2302.06590,2023,The Impact of AI on Developer Productivity: Evidence from GitHub Copilot,pass_to_full_text,,abstract,
+S0019,backward:3,10.1145/3241743,2018,The ABC of Software Engineering Research,exclude,E1,title,
+S0020,backward:4,10.1145/3581641.3584037,2023,The Programmer’s Assistant: Conversational Interaction with a Large Language Model for Software Development,pass_to_full_text,,abstract,
+S0021,backward:4,10.1145/3576915.3623157,2023,Do Users Write More Insecure Code with AI Assistants?,pass_to_full_text,,abstract,
+S0022,backward:3,10.1145/3447580,2021,PLS-SEM for Software Engineering Research,exclude,E1,title,
+S0023,backward:3,10.1145/3476068,2021,How to Evaluate Trust in AI-Assisted Decision Making? A Survey of Empirical Methodologies,exclude,E4,title,
+S0024,backward:4,10.1109/ms.2023.3248401,2023,"Application of Large Language Models to Software Engineering Tasks: Opportunities, Risks, and Implications",exclude,E4,title,
+S0025,backward:4,10.1145/3520312.3534864,2022,Productivity assessment of neural code completion,pass_to_full_text,,abstract,
+S0026,backward:8,10.1145/3454122.3454124,2021,The SPACE of Developer Productivity,exclude,E1,title,
+S0027,backward:3,10.1145/3531146.3533182,2022,Designing for Responsible Trust in AI Systems: A Communication Perspective,exclude,E1,title,
+S0028,backward:5,10.1145/3582083,2022,Taking Flight with Copilot,pass_to_full_text,,abstract,
+S0029,backward:4,10.1145/3397481.3450656,2021,Perfection Not Required? Human-AI Partnerships in Code Translation,pass_to_full_text,,abstract,
+S0030,backward:6,10.1145/3510454.3522684,2022,Is GitHub copilot a substitute for human pair-programming?,pass_to_full_text,,abstract,
+S0031,backward:3,10.1145/3613904.3641936,2024,Reading Between the Lines: Modeling User Behavior and Costs in AI-Assisted Programming,pass_to_full_text,,abstract,
+S0032,forward,10.1016/j.infsof.2024.107610,2024,"Using AI-based coding assistants in practice: State of affairs, perceptions, and ways forward",pass_to_full_text,,abstract,no abstract in OpenAlex
+S0033,backward:3,10.1145/2531602.2531722,2014,Social influences on secure development tool adoption,exclude,E1,title,
+S0034,backward:4,10.18293/seke2023-077,2023,Practices and Challenges of Using GitHub Copilot: An Empirical Study,pass_to_full_text,,abstract,
+S0035,backward:4,10.1145/3490099.3511157,2022,Better Together? An Evaluation of AI-Supported Code Translation,pass_to_full_text,,abstract,
+S0036,backward:4,10.1109/icse43902.2021.00057,2021,Do you Really Code? Designing and Evaluating Screening Questions for Online Surveys with Programmers,exclude,E1,title,
+S0037,forward,10.1007/978-3-031-55642-5_10,2024,Transforming Software Development with Generative AI: Empirical Insights on Collaboration and Workflow,pass_to_full_text,,abstract,no abstract in OpenAlex
+S0038,backward:3,10.1145/3651990,2024,“It would work for me too”: How Online Communities Shape Software Developers’ Trust in AI-Powered Code Generation Tools,pass_to_full_text,,abstract,
+S0039,forward,10.3389/frai.2024.1436350,2024,Software engineering education in the era of conversational AI: current trends and future directions,exclude,E3,title,
+S0040,forward,10.1080/10447318.2024.2375701,2024,Not Merely Useful but Also Amusing: Impact of Perceived Usefulness and Perceived Enjoyment on the Adoption of AI-Powered Coding Assistant,pass_to_full_text,,abstract,
+S0041,forward,10.1145/3706599.3706670,2025,Examining the Use and Impact of an AI Code Assistant on Developer Productivity and Experience in the Enterprise,pass_to_full_text,,abstract,
+S0042,forward,10.1145/3729342,2025,Prompts Are Programs Too! Understanding How Developers Build Software Containing Prompts,pass_to_full_text,,abstract,"Sent to full text in author verification (round 2 sheet I: Grounded-theory interviews with 20 prompt developers, mostly industry engineers and scientists, on prompt-programming practices and mental models.); originally excluded E2 at abstract"
+S0043,forward,10.1145/3643834.3661555,2024,In Whose Voice?: Examining AI Agent Representation of People in Social Interaction through Generative Speech,exclude,E1,title,
+S0044,forward,10.1145/3706598.3714008,2025,The Impact of Generative AI Coding Assistants on Developers Who Are Visually Impaired,pass_to_full_text,,abstract,
+S0045,forward,10.1145/3664646.3664757,2024,Identifying the Factors That Influence Trust in AI Code Completion,pass_to_full_text,,abstract,
+S0046,forward,10.1007/s10664-024-10540-x,2024,An empirical study on developers’ shared conversations with ChatGPT in GitHub pull requests and issues,pass_to_full_text,,abstract,no abstract in OpenAlex
+S0047,forward,10.1016/j.infsof.2025.107710,2025,Fairness-aware practices from developers’ perspective: A survey,exclude,E2,title,
+S0048,forward,10.1109/vl/hcc60511.2024.00015,2024,Developer Behaviors in Validating and Repairing LLM-Generated Code Using IDE and Eye Tracking,pass_to_full_text,,abstract,
+S0049,forward,10.1007/s10664-025-10793-0,2026,Human-AI experience in integrated development environments: a systematic literature review,exclude,E4,title,no abstract in OpenAlex
+S0050,forward,10.1007/978-3-031-72781-8_3,2025,Generative AI for Test Driven Development: Preliminary Results,exclude,E2,title,
+S0051,forward,10.1109/cseet66350.2025.00007,2025,Insights from the Frontline: GenAI Utilization Among Software Engineering Students,exclude,E3,title,
+S0052,forward,10.1109/saner64311.2025.00039,2025,"Building Your Own Product Copilot: Challenges, Opportunities, and Needs",pass_to_full_text,,abstract,"Sent to full text in author verification (round 2 sheet I: Interview study with 26 professional engineers building product copilots, plus brainstorming sessions, on pain points and process challenges.); originally excluded E2 at abstract"
+S0053,forward,10.1109/cseet66350.2025.00023,2025,Students' Perception of ChatGPT in Software Engineering: Lessons Learned from Five Courses,exclude,E3,title,
+S0054,forward,10.1109/icse55347.2025.00242,2025,“Get Me in the Groove”: a Mixed Methods Study on Supporting Adhd Professional Programmers,pass_to_full_text,,abstract,
+S0055,forward,10.1145/3672608.3707778,2025,My Code Is Less Secure with Gen AI: Surveying Developers' Perceptions of the Impact of Code Generation Tools on Security,pass_to_full_text,,abstract,
+S0056,forward,10.1108/k-05-2024-1159,2024,Understanding graphic designers’ usage behavior of generative artificial intelligence tools,exclude,E1,title,
+S0057,forward,10.1109/ase63991.2025.00043,2025,Why AI Agents Still Need You: Findings from Developer-Agent Collaborations in the Wild,pass_to_full_text,,abstract,
+S0058,forward,10.1109/icsme58944.2024.00058,2024,Can Developers Prompt? A Controlled Experiment for Code Documentation Generation,pass_to_full_text,,abstract,
+S0059,forward,10.1109/ms.2024.3439108,2024,Understanding and Designing for Trust in AI-Powered Developer Tooling,pass_to_full_text,,abstract,
+S0060,forward,10.1109/icse55347.2025.00199,2025,"Trust Dynamics in AI-Assisted Development: Definitions, Factors, and Implications",pass_to_full_text,,abstract,
+S0061,forward,10.1109/icsme58944.2024.00045,2024,Investigating Developers' Preferences for Learning and Issue Resolution Resources in the ChatGPT Era,pass_to_full_text,,abstract,
+S0062,forward,10.1007/978-3-031-61175-9_23,2024,Design Principles for Collaborative Generative AI Systems in Software Development,pass_to_full_text,,abstract,"Sent to full text in author verification (round 2 sheet A: Design science paper with 8 practitioner interviews (conference paper, not a book chapter)); originally excluded E5 at abstract"
+S0063,forward,10.1080/15228053.2025.2558443,2025,Developing a framework for addressing ethical challenges in generative AI,exclude,E5,title,
+S0064,forward,10.1145/3613904.3642721,2024,Understanding Documentation Use Through Log Analysis: A Case Study of Four Cloud Services,exclude,E1,title,
+S0065,forward,10.1145/3802827,2026,Enhancing Automated Unit Test Generation with Large Language Models: A Systematic Literature Review,exclude,E4,title,
+S0066,forward,10.1109/asew67777.2025.00053,2025,AI for Requirements Engineering: Industry Adoption and Practitioner Perspectives,pass_to_full_text,,abstract,
+S0067,forward,10.1016/j.jss.2025.112552,2025,Extension decisions in open source software ecosystem,exclude,E1,title,no abstract in OpenAlex
+S0068,forward,10.1145/3696630.3730563,2025,AI in Software Engineering: Perceived Roles and Their Impact on Adoption,pass_to_full_text,,abstract,
+S0069,forward,10.1109/codit62066.2024.10708135,2024,AI Pair Programming Acceptance: A Value-Based Approach with AHP Analysis,pass_to_full_text,,abstract,
+S0070,forward,10.1145/3793302.3793617,2026,Human-Agent versus Human Pull Requests: A Testing-Focused Characterization and Comparison,pass_to_full_text,,title,Sent to full text in author verification (round 2 sheet A: MSR study comparing testing in agent-assisted and human pull requests from real projects); originally excluded E2 at title
+S0071,forward,10.1007/s10515-026-00608-x,2026,"Architecting open, accountable, and trustworthy AI-IDEs",exclude,E5,title,
+S0072,forward,10.1016/j.jss.2025.112684,2025,Web app performance testing in industrial contexts: Supporting workload generation with E2E-Loader++,exclude,E1,title,
+S0073,forward,10.1145/3772370,2025,Facilitating Trust in AI-assisted Software Tools,pass_to_full_text,,abstract,
+S0074,forward,10.1145/3743133,2025,Developer Perspectives on Licensing and Copyright Issues Arising from Generative AI for Software Development,pass_to_full_text,,abstract,
+S0075,forward,10.1109/icse-seip66354.2025.00033,2025,Software Engineering and Foundation Models: Insights from Industry Blogs Using a Jury of Foundation Models,exclude,E5,title,
+S0076,forward,10.1109/icst62969.2025.10988972,2025,"Challenges, Strategies, and Impacts: A Qualitative Study on UI Testing in CI/CD Processes from GitHub Developers' Perspectives",exclude,E1,title,
+S0077,forward,10.2139/ssrn.5353252,2025,Developer Perspectives on Licensing and Copyright Issues Arising from Generative AI for Software Development,exclude,E6,abstract,SSRN record; the same survey of 574 developers on GenAI copyright exists as arXiv 2411.10877 and in ACM TOSEM (ICSE 2026 journal-first). (code corrected in author verification)
+S0078,forward,10.1109/icercs63125.2024.10895857,2024,"Towards CodeBlizz: Developing an AI-Driven IDE Plugin for Real-Time Code Suggestions, Debugging, and Learning Assistance with Generative AI and Machine Learning Models",exclude,E2,title,
+S0079,forward,10.1007/978-3-031-73503-5_3,2024,Assessment on the Effectiveness of GitHub Copilot as a Code Assistance Tool: An Empirical Study,pass_to_full_text,,abstract,no abstract in OpenAlex
+S0080,forward,10.1145/3660829.3660848,2024,Developers' Perspective on Today's and Tomorrow's Programming Tool Assistance: A Survey,pass_to_full_text,,abstract,
+S0081,forward,10.1145/3793302.3793362,2026,Are Coding Agents Generating Over-Mocked Tests? An Empirical Study,exclude,E2,title,
+S0082,forward,10.1145/3786580.3786965,2026,On the Role and Impact of GenAI Tools in Software Engineering Education,exclude,E3,title,
+S0083,forward,10.1007/s10664-026-10805-7,2026,Quantifying adoption: A SEM study of quantum software technology in software development,exclude,E1,title,
+S0084,forward,10.1016/j.jss.2025.112723,2025,Applying generative artificial intelligence for vulnerability fixing in a proprietary software ecosystem,pass_to_full_text,,abstract,no abstract in OpenAlex
+S0085,forward,10.1007/s10664-025-10730-1,2025,Continuance use of AI coding assistants among South Korean Industry Developers: A survey case study with large language models,pass_to_full_text,,abstract,no abstract in OpenAlex
+S0086,forward,10.1002/mar.70028,2025,GenAI Use Behavior and Post‐Failure Perceptions Among People With Functional Disabilities: A Multimethod Study,exclude,E1,title,
+S0087,forward,10.1145/3756681.3756951,2025,Emotional Strain and Frustration in LLM Interactions in Software Engineering,pass_to_full_text,,abstract,
+S0088,forward,10.1109/fie61694.2024.10893560,2024,WIP: Impact of Generative AI on Learning: Foci and Parameters for an Assessment Tool,exclude,E3,title,
+S0089,forward,10.1145/3664646.3664762,2024,Unveiling Assumptions: Exploring the Decisions of AI Chatbots and Human Testers,exclude,E2,title,
+S0090,forward,10.1145/3808120,2026,How Do Developers Interact with AI? An Exploratory Study on Modeling Developer Programming Behavior,pass_to_full_text,,abstract,
+S0091,forward,10.1145/3805689.3812402,2026,"Human oversight of agentic systems in practice: Examining the oversight work, challenges, and heuristics of developers using software agents",pass_to_full_text,,abstract,
+S0092,forward,10.1145/3820165,2026,"Faster Code, Deeper Debt? A Multivocal Literature Review on Technical Debt and Its Early Signs in LLM-Assisted Software Development",exclude,E4,title,
+S0093,forward,10.1145/3816247,2026,"A Mixed-Method Study of Hot Fixing in Industry: Practices, Bottlenecks, and Opportunities",exclude,I1,abstract,Hot-fixing practices survey and interviews with no AI focus; the full text mentions AI only as a future opportunity. (code corrected in author verification)
+S0094,forward,10.5753/jserd.2026.5969,2026,"Democratizing AI Development: A Feature-Based Categorization of API Platforms, Development Frameworks, LCNC and AIaaS Platforms for LLM-Based Applications",exclude,E5,title,
+S0095,forward,10.3390/educsci16050706,2026,Introducing the Edu-GenAI Rubric: A Theory-Informed Tool for Assessing the Educational Value of Large Language Models and AI Media Generators,exclude,E3,title,
+S0096,forward,10.1145/3772318.3791260,2026,Evolving Enactions of Expertise: Software Engineers’ Evaluation and Demonstration of Coding Expertise with AI Coding Assistants,pass_to_full_text,,abstract,
+S0097,forward,10.1145/3772318.3791845,2026,"Are We Automating the Joy Out of Work? Designing AI to Augment Work, Not Meaning",exclude,E1,abstract,
+S0098,forward,10.1145/3786583.3786872,2026,"Less Effort, More Productivity: Lessons Learned from Developing Millions of Lines of Code with Large Language Model",pass_to_full_text,,abstract,
+S0099,forward,10.1145/3786583.3786885,2026,"AI Where It Matters: Where, Why, and How Developers Want AI Support in Daily Work",pass_to_full_text,,abstract,
+S0100,forward,10.1145/3786583.3786848,2026,Beyond the Commit: Developer Perspectives on Productivity with AI Coding Assistants,pass_to_full_text,,abstract,
+S0101,forward,10.3389/frai.2026.1772418,2026,Toward LLM-aware software effort estimation: a conceptual framework,exclude,E5,title,
+S0102,forward,10.1145/3742413.3789057,2026,CodeVoyager: Integrating Interactive Visual Aids with LLMs for Code Comprehension,exclude,E2,title,
+S0103,forward,10.1109/tse.2026.3655626,2026,From Disruptions to Discussions: How GenAI Impacts Human Interactions in Software Development,pass_to_full_text,,abstract,
+S0104,forward,10.1177/10591478261420000,2026,Don’t Count Non-Targeted Seeding Out Just Yet,exclude,E1,title,
+S0105,forward,10.1007/978-3-032-27096-2_11,2026,Extending AI-Assisted Software Development Beyond Vibe Coding,exclude,E5,title,
+S0106,forward,10.1145/3758317.3759680,2025,An Exploration of How Generative AI Affects Workflow and Collaboration in a Software Engineering Course,exclude,E3,abstract,
+S0107,forward,10.1109/mipro65660.2025.11131852,2025,An Insight into the Impact of Generative Artificial Intelligence Tools on Software Development Practices,pass_to_full_text,,abstract,
+S0108,forward,10.1109/tse.2025.3568056,2025,Developers’ Views on Commercial Involvement in OSS: A Survey From Three Projects,exclude,E1,title,
+S0109,forward,10.1109/botse67031.2025.00014,2025,Opportunities and Challenges of Software Engineering Bots: A Forward-Looking Analysis,exclude,E5,title,
+S0110,forward,10.1109/icsme58944.2024.00035,2024,Towards Identifying Code Proficiency Through the Analysis of Python Textbooks,exclude,E1,title,
+S0111,forward,10.1109/syscon61195.2024.10553587,2024,Success Factors in the Specification of Operational Scenarios - An Industrial Perspective,exclude,E1,title,
+S0112,forward,10.1080/10447318.2026.2746841,2026,"Contextual AI Coding Assistants in Professional Practice: A Mixed-Methods Investigation of Perceptions, Benefits, and Experience-Based Challenges",pass_to_full_text,,abstract,
+S0113,forward,10.3390/tae2040024,2026,An Exploratory Pilot Study of Cognitive Factors Influencing the Adoption of AI Coding Agents in Agile Development Teams,pass_to_full_text,,abstract,
+S0114,forward,10.1007/978-3-032-38498-0_9,2026,Agency Perceptions and Trust in Generative AI: A Longitudinal Study on Software Engineers,pass_to_full_text,,abstract,no abstract in OpenAlex
+S0115,forward,10.1007/978-3-032-36012-0_21,2026,Toward an Explainable Generative AI: Investigating User Needs Through a User-Centered Study,pass_to_full_text,,abstract,no abstract in OpenAlex
+S0116,forward,10.1145/3832299,2026,Silence of Commit Messages: An Empirical Study for Vulnerability Commit Message Generation using Large Language Models,exclude,E2,title,
+S0117,forward,10.1016/j.jss.2026.113129,2026,Large language models in software project management: A two-phase systematic literature review,exclude,E4,title,
+S0118,forward,10.1145/3829807.3829904,2026,Designing Constrained AI Assistance for Novice Programmers: Tensions and Hypotheses from a JupyterLab Hint System,exclude,E3,title,
+S0119,forward,10.1145/3797488,2026,Beyond the Hype: The Efficiency-Throughput Gap with GitHub Copilot,pass_to_full_text,,abstract,
+S0120,forward,10.1145/3822455.3830306,2026,Software Development using Low-Code Platforms or AI-Assistants: A Case Study-based Comparison,exclude,E3,abstract,13-week case study with 14 master's students in five teams comparing low-code platforms and AI assistants. (code corrected in author verification)
+S0121,forward,10.1007/978-3-032-27235-5_11,2026,Nudging Software Developers Toward SOLID Practices Through a Persuasive IDE Plugin,exclude,E2,title,no abstract in OpenAlex
+S0122,forward,10.1007/978-3-032-36587-3_34,2026,Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories,exclude,E2,title,no abstract in OpenAlex
+S0123,forward,10.1007/978-3-032-36590-3_12,2026,Decision-Makers’ Perceptions of Barriers to AI Coding Assistant Adoption—A Survey Study,pass_to_full_text,,abstract,no abstract in OpenAlex
+S0124,forward,10.1007/978-3-032-36590-3_31,2026,"LiteReviewer: A Practical, Energy-Aware Code Review System Using Local Language Models",exclude,E2,title,no abstract in OpenAlex
+S0125,forward,10.1007/978-3-032-36590-3_28,2026,"From Newcomers to Long-Term Users: Shifts in Intrinsic, Extrinsic, and Task-Related Factors Driving GHCP Adoption",pass_to_full_text,,abstract,no abstract in OpenAlex
+S0126,forward,10.18260/1-2--59352,2026,Engineering Students' Usage and Perceptions of GitHub Copilot in Open-Source Projects,exclude,E3,title,
+S0127,forward,10.1145/3765965.3816683,2026,Unpacking Human–GenAI Collaboration in Software Engineering Education,exclude,E3,title,
+S0128,forward,10.1007/s10515-026-00648-3,2026,"GenAI as an instant, readily available co-developer: redefining software design process for AI native hybrid work",pass_to_full_text,,abstract,
+S0129,forward,10.1007/s11219-026-09777-0,2026,Understanding the developer and user perspectives of design pattern detection tools,exclude,E1,title,
+S0130,forward,10.1145/3803846.3807462,2026,Patterns of Developer Adoption of LLM-Generated Code Refactoring Suggestions,pass_to_full_text,,abstract,
+S0131,forward,10.1145/3805029.3818286,2026,Exploring the Impact of Artificial Intelligence on Complex Software System Developers’ Work: A Self-Determination Theory Perspective,pass_to_full_text,,abstract,
+S0132,forward,10.1007/s10664-026-10876-6,2026,Key AI features to support scrum software engineering: practitioners’ perspective,pass_to_full_text,,abstract,
+S0133,forward,10.1145/3793657.3793877,2026,"Too Much AI, Too Little Trust: What the Software Engineering Community Really Thinks",pass_to_full_text,,abstract,no abstract in OpenAlex
+S0134,forward,10.1145/3793302.3793580,2026,When is Generated Code Difficult to Comprehend? Assessing AI Agent Python Code Proficiency in the Wild,exclude,E2,title,
+S0135,forward,10.1145/3744916.3787781,2026,Software Vulnerability Management in the Era of Artificial Intelligence: An Industry Perspective,pass_to_full_text,,abstract,
+S0136,forward,10.1145/3786161.3788464,2026,Essence Coach: A Bot for Software Practice Adoption,exclude,E2,title,
+S0137,forward,10.1145/3794860.3794889,2026,"“I like using GenAI as a tool, but with the feeling that I’m better than it”: Exploring How Students Negotiate Computing Identity in the Age of GenAI",exclude,E3,abstract,
+S0138,forward,10.1145/3794860.3794892,2026,Bridging the Socio-Emotional Gap: The Functional Dimension of Human-AI Collaboration for Software Engineering,pass_to_full_text,,abstract,
+S0139,forward,10.1145/3794860.3794907,2026,Why Do We Code? A Theory on Motivations and Challenges in Software Engineering from Education to Practice,exclude,I1,abstract,"Interview-based theory of motivations and challenges from SE education to practice, with no AI focus (AI mentioned once in passing). (code corrected in author verification)"
+S0140,forward,10.67825/lrjstm.2026.8010116,2026,Evaluating the Impact of AI Assisted Development Tools on Software Developer Productivity in Selected IT Companies in Nepal,pass_to_full_text,,abstract,
+S0141,forward,10.1109/scse70081.2026.11499838,2026,AI Adoption in Software Development: TOE-Based Drivers of Productivity Enhancement in Sri Lanka,pass_to_full_text,,abstract,
+S0142,forward,10.70315/uloap.ulirs.2026.0301009,2026,Accelerating Mobile Application Development and Testing with Artificial Intelligence: A Systematic Literature Review,exclude,E4,title,
+S0143,forward,10.1007/978-3-032-14518-5_12,2026,Investigating Generative AI’s Impact on Software Organizations’ Security Practices: A Multi-case Study Using Gioia Methodology,pass_to_full_text,,abstract,
+S0144,forward,10.1155/hbe2/2320511,2026,The Dark Side of Generative AI: A Cross‐Domain Systematic Investigation,exclude,E4,title,
+S0145,forward,10.2139/ssrn.6826889,2026,Towards AI Transformation in Software Engineering - Selecting Generative AI Use Cases,exclude,E6,abstract,no abstract in OpenAlex
+S0146,forward,10.2139/ssrn.6880210,2026,Risk-Aware Requirements Engineering for Generative AI-Enabled Software Systems: A Framework and Empirical Validation,exclude,E5,title,no abstract in OpenAlex
+S0147,forward,10.1007/978-3-032-30863-4_20,2026,Understanding Generative AI Adoption in Development Work: The Role of Developer Experience,pass_to_full_text,,abstract,no abstract in OpenAlex
+S0148,forward,10.1515/9783111436548-006,2025,109PwnPilot: could an adversary be pair programming with our most trusted software engineers?,exclude,E2,title,
+S0149,forward,10.1145/3719027.3765065,2025,It Should Be Easy but... New Users' Experiences and Challenges with Secret Management Tools,exclude,E1,title,
+S0150,forward,10.1109/icitda68167.2025.11332391,2025,Assessing Indonesia's Readiness for Agentic Coding Adoption in Transforming Software Development,pass_to_full_text,,abstract,
+S0151,forward,10.5753/sbqs.2025.13845,2025,Assessing the Use of a Code Generation Assistant in Professional Software Development: An Experience Report,pass_to_full_text,,abstract,
+S0152,forward,10.69899/limes-plus25222046m,2025,"AI Assistants in Programming: Multidimensional Analysis of Usefulness, Changes in Work Attitudes, and Future Expectations for Developers in the Republic of Serbia",pass_to_full_text,,abstract,
+S0153,forward,10.1145/3696630.3731473,2025,Towards Privacy-Preserving Code Generation: Understanding and Mitigating Memorization in Code Large Language Models,exclude,E2,title,
+S0154,forward,10.1145/3696630.3731469,2025,Co-Intelligence in Software Engineering: Understanding and Optimizing GenAI Integration in Software Engineering for Skill Development in Time-Constrained Programming,pass_to_full_text,,abstract,
+S0155,forward,10.1145/3756681.3756955,2025,Unveiling Ruby: Insights from Stack Overflow and Developer Survey,exclude,E1,title,
+S0156,forward,10.1109/iwcmc65282.2025.11059508,2025,ChatGPT for Coding: User Insights and Challenges in Program Generation,pass_to_full_text,,abstract,
+S0157,forward,10.62273/oemc9700,2025,"Navigating the AI Landscape: An Analysis of AI Developer Tools Usage, Sentiment, and Trust Among IT Professionals",pass_to_full_text,,abstract,no abstract in OpenAlex
+S0158,forward,10.1007/978-3-031-93418-6_23,2025,Scenarios and Requirements for Supporting Workplace Risk Assessment with Artificial Intelligence,exclude,E1,title,no abstract in OpenAlex

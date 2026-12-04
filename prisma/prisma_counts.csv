@@ -1,0 +1,24 @@
+Stage (Screening),Count
+Identified: ACM Digital Library,130
+Identified: IEEE Xplore,558
+Identified: Scopus substitute (OpenAlex 949 + DBLP 7),956
+Identified: arXiv,231
+TOTAL identified,1875
+After de-duplication,1585
+After title/abstract screening,119
+Included after full-text screening,84
+Added by snowballing,60
+Added from other sources (METR),1
+TOTAL included,145
+Detail: duplicates removed,290
+Detail: excluded by metadata rule,496
+Detail: excluded on title,900
+Detail: excluded on abstract,70
+Detail: database reports assessed,113
+Detail: database reports excluded at full text,29
+Detail: database reports not retrieved,6
+Detail: snowball candidates screened,158
+Detail: snowball reports sought,75
+Detail: snowball reports assessed,72
+Detail: snowball reports excluded at full text,12
+Detail: snowball reports not retrieved,3

@@ -1,0 +1,23 @@
+ID,Field,v1.0 value,v1.1 value
+R1487,"Study (author, year)",Tufano et al. (2024),Tufano et al. (2025)
+R1492,"Study (author, year)",Tabarsi et al. (2025),Tabarsi et al. (2026)
+R0755,"Study (author, year)",Schmitt et al. (2024),Schmitt et al. (2025)
+S0073,"Study (author, year)",Johnson et al. (2025),Johnson et al. (2026)
+R0087,"Study (author, year)",Khati et al. (2025),Khati et al. (2026)
+R1496,"Study (author, year)",Lambiase et al. (2025),Lambiase et al. (2026)
+S0032,"Study (author, year)",Sergeyuk et al. (2024),Sergeyuk et al. (2025)
+S0087,"Study (author, year)",Montes and Khojah (2025),Martinez Montes and Khojah (2025)
+R0049,"Study (author, year)",Alami et al. (2026),Alami et al. (2026a)
+R1374,"Study (author, year)",Alami et al. (2026),Alami et al. (2026b)
+R1562,"Study (author, year)",Chen et al. (2026),Chen et al. (2026a)
+S0100,"Study (author, year)",Chen et al. (2026),Chen et al. (2026b)
+R0095,"Study (author, year)",Gao et al. (2026),Gao et al. (2026a)
+R0125,"Study (author, year)",Gao et al. (2026),Gao et al. (2026b)
+R0205,"Study (author, year)",Khojah et al. (2026),Khojah et al. (2026a)
+R1565,"Study (author, year)",Khojah et al. (2026),Khojah et al. (2026b)
+R0031,"Study (author, year)",Li et al. (2026),Li et al. (2026a)
+R0517,"Study (author, year)",Li et al. (2026),Li et al. (2026b)
+R1487,DOI / arXiv,2411.11401,10.1109/icse55347.2025.00060
+R1565,DOI / arXiv,2606.26505,10.1145/3832783.3834423
+R1565,Venue / type,arXiv preprint,IEEE/ACM International Conference on Automated Software Engineering (ASE)
+R0755,Venue / type,arXiv preprint,International Conference on Information Systems (ICIS)

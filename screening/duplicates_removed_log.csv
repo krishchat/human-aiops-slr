@@ -1,0 +1,291 @@
+kept,dropped_source,dropped_id,match
+What Guides Our Choices? Modeling Developers' Trust and Behavioral Intentions Towards Gena,IEEE,11029764,doi
+How Can Subgroup Discovery Help AIOps?,IEEE,9678697,doi
+Beyond Accuracy and Robustness Metrics for Large Language Models for Code,IEEE,10554900,doi
+On the Taxonomy of Developers' Discussion Topics with ChatGPT,IEEE,10555669,exact_title
+An Empirical Study of Generative AI Adoption in Software Engineering,DBLP,journals/corr/abs-2512-23327,exact_title
+Navigating the Complexity of Generative AI Adoption in Software Engineering—RCR Report,DBLP,journals/tosem/Russo24a,doi
+Navigating the Complexity of Generative AI Adoption in Software Engineering,DBLP,journals/corr/abs-2307-06081,exact_title
+Modern Hybrid Infrastructure Monitoring With Zabbix And Salesforce Einstein Copilot For In,OpenAlex,https://openalex.org/W7114799811,exact_title
+Modern Hybrid Infrastructure Monitoring With Zabbix And Salesforce Einstein Copilot For In,OpenAlex,https://openalex.org/W7114769417,exact_title
+Enterprise-Scale Application And Network Modernization Strategies,OpenAlex,https://openalex.org/W7130422817,exact_title
+Operational Excellence in Distributed Cloud and Network Platforms,OpenAlex,https://openalex.org/W7129758289,exact_title
+How Can Subgroup Discovery Help AIOps?,OpenAlex,https://openalex.org/W3199288808,doi
+Investigating Explainability of Generative AI for Code through Scenario-based Design,OpenAlex,https://openalex.org/W4220962633,doi
+PwnPilot: Reflections on Trusting Trust in the Age of Large Language Models and AI Code As,OpenAlex,https://openalex.org/W4394597036,doi
+"A Joint Study of the Challenges, Opportunities, and Roadmap of MLOps and AIOps: A Systemat",OpenAlex,https://openalex.org/W4386981920,doi
+Generative & Responsible AI - LLMs Use in Differential Governance,OpenAlex,https://openalex.org/W4400811422,doi
+Code Review Automation: Strengths and Weaknesses of the State of the Art,OpenAlex,https://openalex.org/W4390480971,doi
+How much SPACE do metrics have in GenAI assisted software development?,OpenAlex,https://openalex.org/W4391979620,doi
+Navigating the Complexity of Generative AI Adoption in Software Engineering,OpenAlex,https://openalex.org/W4393278146,doi
+Beyond Accuracy and Robustness Metrics for Large Language Models for Code,OpenAlex,https://openalex.org/W4398239135,doi
+Evaluating Human-AI Partnership for LLM-based Code Migration,OpenAlex,https://openalex.org/W4396833224,doi
+Poisoned ChatGPT Finds Work for Idle Hands: Exploring Developers’ Coding Practices with In,OpenAlex,https://openalex.org/W4402263641,doi
+Generative AI in Software Engineering Must Be Human-Centered: The Copenhagen Manifesto,OpenAlex,https://openalex.org/W4399208096,doi
+Investigating and Designing for Trust in AI-powered Code Generation Tools,OpenAlex,https://openalex.org/W4399361983,doi
+Navigating the Complexity of Generative AI Adoption in Software Engineering—RCR Report,OpenAlex,https://openalex.org/W4400914462,doi
+University Students' Perception and Expectations of Generative AI Tools for Software Engin,OpenAlex,https://openalex.org/W4402389802,doi
+Leveraging Open Source LLMs for Software Engineering Education and Training,OpenAlex,https://openalex.org/W4402402569,doi
+Generative AI: Redefining the Future of Software Engineering,OpenAlex,https://openalex.org/W4403122935,doi
+Augmenting Automatic Root-Cause Identification with Incident Alerts Using LLM,OpenAlex,https://openalex.org/W4406499824,doi
+Optimizing and Enhancing IT Operation Operating Models Through Artificial Intelligence,OpenAlex,https://openalex.org/W4407303924,doi
+"Motivations, Challenges, Best Practices, and Benefits for Bots and Conversational Agents i",OpenAlex,https://openalex.org/W4403746419,doi
+Building Reliable IoT Ecosystems: A Generative AI-Enabled Federated Learning-Based Trust M,OpenAlex,https://openalex.org/W4405023098,doi
+Automatic Programming: Large Language Models and Beyond,OpenAlex,https://openalex.org/W4405396136,doi
+Large Language Model for Vulnerability Detection and Repair: Literature Review and the Roa,OpenAlex,https://openalex.org/W4405543707,doi
+Advanced AI-Driven Cybersecurity Solutions for Proactive Threat Detection and Response in ,OpenAlex,https://openalex.org/W4406893042,exact_title
+Real-Time Network Monitoring and Incident Response with AI-Driven Automation Data Center a,OpenAlex,https://openalex.org/W4416084641,exact_title
+Code2Req: Using Generative AI to generate requirements from source code,OpenAlex,https://openalex.org/W7108205261,exact_title
+Automated Program Refinement: Guide and Verify Code Large Language Model with Refinement C,OpenAlex,https://openalex.org/W4406221650,doi
+AI-Enhanced Water Quality Monitoring System with Anomaly Detection and Predictive Maintena,OpenAlex,https://openalex.org/W4408442798,doi
+With Great Power Comes Great Responsibility: The Role of Software Engineers,OpenAlex,https://openalex.org/W4406866191,doi
+Unsupervised Anomaly Detection in Multivariate Time Series across Heterogeneous Domains,OpenAlex,https://openalex.org/W4413826324,doi
+Students' Use of GitHub Copilot for Working with Large Code Bases,OpenAlex,https://openalex.org/W4407771444,doi
+Generative AI and Empirical Software Engineering: A Paradigm Shift,OpenAlex,https://openalex.org/W4417314561,exact_title
+Seventh Workshop on Emerging Software Engineering Education(WESEE 2025),OpenAlex,https://openalex.org/W4409646835,doi
+"The New Developer: AI Skill Threat, Identity Change & Developer Thriving in the Transition",OpenAlex,https://openalex.org/W4408477152,exact_title
+Exploring the Use of GenAI in Automating Software Testing,OpenAlex,https://openalex.org/W4414054573,doi
+The Role of Generative AI Models in Requirements Engineering: A Systematic Literature Revi,OpenAlex,https://openalex.org/W4410205944,doi
+Paradigm shift on Coding Productivity Using GenAI,OpenAlex,https://openalex.org/W4416381219,exact_title
+What Guides Our Choices? Modeling Developers' Trust and Behavioral Intentions Towards Gena,OpenAlex,https://openalex.org/W4411551669,doi
+Human and Machine: How Software Engineers Perceive and Engage with AI-Assisted Code Review,OpenAlex,https://openalex.org/W4411233858,doi
+Trustworthiness of Large Language Models for Code,OpenAlex,https://openalex.org/W4411271299,doi
+Exploring GenAI-Driven Innovation in Game Development,OpenAlex,https://openalex.org/W4411272174,doi
+Supporting Brainstorming Activities with Bots in Software Engineering Education,OpenAlex,https://openalex.org/W4411688750,doi
+How Developers Interact with AI: A Taxonomy of Human-AI Collaboration in Software Engineer,OpenAlex,https://openalex.org/W4411950612,doi
+Exploring GenAI in Software Development: Insights from a Case Study in a Large Brazilian C,OpenAlex,https://openalex.org/W4413360453,doi
+Time to Retrain? Detecting Concept Drifts in Machine Learning Systems,OpenAlex,https://openalex.org/W4413360581,doi
+Analysis of Student-LLM Interaction in a Software Engineering Project,OpenAlex,https://openalex.org/W4411233057,doi
+Enhancing Developer Productivity: Benchmarking LLM-Powered Tools like GitHub Copilot and T,OpenAlex,https://openalex.org/W4411447237,doi
+NextGen AI-Infused IT Operations Model: Revolutionizing Application Maintenance for Modern,OpenAlex,https://openalex.org/W4413980690,doi
+Responsible Generative AI for Software Development Life Cycle,OpenAlex,https://openalex.org/W4413181258,doi
+Investigation of advancing LLMs model for smart contract vulnerabilities detection,OpenAlex,https://openalex.org/W4414231590,doi
+"Trust, transparency, and adoption in generative AI for software engineering: Insights from",OpenAlex,https://openalex.org/W4411251312,doi
+Bridging Academia and Industry: Leveraging Generative AI in a Software Engineering Course ,OpenAlex,https://openalex.org/W4411374687,doi
+Paradigm shift on Coding Productivity Using GenAI,OpenAlex,https://openalex.org/W7117154582,doi
+Human-AI Collaboration in Software Development: A Mixed-Methods Study of Developers’ Use o,OpenAlex,https://openalex.org/W4412703929,doi
+The Rest of the Robots: Generative AI in Post-introductory Computing Education,OpenAlex,https://openalex.org/W7128717130,doi
+How Software Engineers Engage with AI: A Pragmatic Workflow,OpenAlex,https://openalex.org/W4414886872,exact_title
+PrivNet—Generative AI-Augmented Quantum Privacy Framework for Vehicular Networks,OpenAlex,https://openalex.org/W4412722341,doi
+Generative Artificial Intelligence for Software Engineering -- A Research Agenda,OpenAlex,https://openalex.org/W4412899734,fuzzy_title
+Benchmarking of Generative AI Tools in Software Engineering Education: Formative Insights ,OpenAlex,https://openalex.org/W4412757830,doi
+Zero Trust Architectures Empowered by AI: A Paradigm Shift in Cloud and Edge Cybersecurity,OpenAlex,https://openalex.org/W4414458836,doi
+Evaluating Capabilities and Perspectives of Generative AI Tools in Smart Contract Developm,OpenAlex,https://openalex.org/W7110791997,doi
+Enhancing MarkEd with Peer Feedback Functionality with LLM Support,OpenAlex,https://openalex.org/W4413846313,doi
+A Secure Threat Detection Framework for Federated Learning in Healthcare Environments,OpenAlex,https://openalex.org/W4416250384,doi
+Explainable AI-Driven Threat Detection and Response for Industrial IoT,OpenAlex,https://openalex.org/W4415223108,doi
+Can LLMs Hack Enterprise Networks? Autonomous Assumed Breach Penetration-Testing Active Di,OpenAlex,https://openalex.org/W4414091921,doi
+Integrating Generative AI into Digital Transformation: A Unified Pilot-to-Production Frame,OpenAlex,https://openalex.org/W7128739377,doi
+Beyond Initial Design: AI Advancement of Portable Ultrasound Technology for Brain Perfusio,OpenAlex,https://openalex.org/W7129566878,doi
+AI-Driven Dynamic Competency Graph Model for Bridging Industry-Academia Gaps in Software E,OpenAlex,https://openalex.org/W7114779562,doi
+Verifiable Collaboration among Agentic Code Assistants using Blockchain for Software Engin,OpenAlex,https://openalex.org/W7155042628,doi
+An Open-Source Framework for LLM-Based Parallel Python Code Generation and Benchmarking,OpenAlex,https://openalex.org/W7155078521,doi
+Exploring the Evidence-Based SE Beliefs of Generative AI Tools,OpenAlex,https://openalex.org/W7123335674,doi
+We Know What You're Looking For: Recommendation for Large-Scale Open Source Software,OpenAlex,https://openalex.org/W7123354520,doi
+How Do Programmers Evaluate AI-Generated Code?,OpenAlex,https://openalex.org/W7123362087,doi
+Generative AI in Agile Software Development: A Comprehensive Survey,OpenAlex,https://openalex.org/W4417404639,doi
+Generative AI for DTN Initialization: High-Fidelity Time-Series Network Data Synthesis via,OpenAlex,https://openalex.org/W7130540399,doi
+HFSD Workshop Keynote: ISSREW 2025,OpenAlex,https://openalex.org/W4416874051,doi
+Analysis on intelligent DevOps by using AI-Powered automation for cloud application manage,OpenAlex,https://openalex.org/W7140733307,doi
+WIP: Generative Artificial Intelligence in Undergraduate Software Engineering Education,OpenAlex,https://openalex.org/W7123954733,doi
+Enterprise Networking Trends and Evaluation of AI Assistants,OpenAlex,https://openalex.org/W4417338345,doi
+Understanding Software Engineering Agents: A Study of Thought-Action-Result Trajectories,OpenAlex,https://openalex.org/W7125905084,doi
+The Future of Generative AI in Software Engineering: A Vision From Industry and Academia i,OpenAlex,https://openalex.org/W7124837087,doi
+Generative AI and Empirical Software Engineering: A Paradigm Shift,OpenAlex,https://openalex.org/W7124939946,doi
+LLM - Driven Autonomous Cloud Automation Agent,OpenAlex,https://openalex.org/W4417509377,doi
+Understanding Software Engineering Agents: A Study of Thought-Action-Result Trajectories,OpenAlex,https://openalex.org/W7165666255,exact_title
+A Dynamic RBAC Framework for Real-Time Detection and Prevention of Unauthorized Access in ,OpenAlex,https://openalex.org/W7123570164,doi
+Generative AI-Based Smart Energy Meter with Consumption Prediction and Optimization,OpenAlex,https://openalex.org/W7164039742,doi
+Explainable Generative AI Models for Anomaly Detection in Transactional Finance Data,OpenAlex,https://openalex.org/W7117769867,doi
+Large Language Models for Software Engineering: A Reproducibility Crisis,OpenAlex,https://openalex.org/W4416953459,exact_title
+Blockchain-Integrated Generative AI Framework for Robust Deepfake Detection and Digital Me,OpenAlex,https://openalex.org/W7129212621,doi
+A Unified Knowledge-Driven Framework for Encrypted DNS Threat Awareness,OpenAlex,https://openalex.org/W7124447669,doi
+Ep. 24: AI Upskilling: Beyond the Code,OpenAlex,https://openalex.org/W7134948743,exact_title
+Integrating AI Development Tools in the Classroom: A Multi-Tool Case Study on Learning Out,OpenAlex,https://openalex.org/W7141624544,doi
+BADS: Real-Time Anomaly Detection and Reporting for Cross-Chain Bridges Using Large Langua,OpenAlex,https://openalex.org/W7140099033,doi
+"Autonomous LLM Agent: A Memory-Augmented, Edge-Optimized SHAP Explanations With Zero-Day A",OpenAlex,https://openalex.org/W7117257436,doi
+Applications of GenAI on Wireless and Cybersecurity,OpenAlex,https://openalex.org/W7117977029,doi
+An Empirical Study of Generative AI Adoption in Software Engineering,OpenAlex,https://openalex.org/W7117671477,doi
+The Rest of the Robots: Generative AI in Post-introductory Computing Education,OpenAlex,https://openalex.org/W7128985532,exact_title
+An Empirical Study of Generative AI Adoption in Software Engineering,OpenAlex,https://openalex.org/W7140077114,exact_title
+How Software Engineers Engage with AI: A Pragmatic Workflow,OpenAlex,https://openalex.org/W7161601193,doi
+A Systematic Mapping Study on Developer Profile Modeling in Software Engineering,OpenAlex,https://openalex.org/W7162123864,doi
+"Natural Language Input, Semantic Track Representation, and LLM Inference: Making the Marit",OpenAlex,https://openalex.org/W7171700908,exact_title
+Generative AI for Software Development Automation,OpenAlex,https://openalex.org/W7171715683,exact_title
+"α 3 -SecBench: A Large-Scale Evaluation Suite of Security, Resilience, and Trust for LLM-B",OpenAlex,https://openalex.org/W7223215348,doi
+"A Trustworthy Hybrid ML-GenAI Architecture for Autonomous, Behavior-Aware Resource Allocat",OpenAlex,https://openalex.org/W7131392660,doi
+AI-Augmented Software Engineering for Rapid Feature Delivery and Operations Automation,OpenAlex,https://openalex.org/W7131419732,doi
+Between Policy and Practice: GenAI Adoption in Agile Software Development Teams,OpenAlex,https://openalex.org/W7123448731,exact_title
+Empirical Analysis of Generative Ai Adoption in Software Development,OpenAlex,https://openalex.org/W7123474005,fuzzy_title
+Agentic Pipelines in Embedded Software Engineering: Emerging Practices and Challenges,OpenAlex,https://openalex.org/W7124478423,exact_title
+Agentic Much? Adoption of Coding Agents on GitHub,OpenAlex,https://openalex.org/W7125830813,exact_title
+"α 3 -SecBench: A Large-Scale Evaluation Suite of Security, Resilience, and Trust for LLM-B",OpenAlex,https://openalex.org/W7125833910,exact_title
+Interpretable Generative Anomaly Detection for Diabetic Retinopathy using Fundus Images,OpenAlex,https://openalex.org/W7140076481,doi
+"Benchmarking AI Tools for Software Engineering Education: Insights into Design, Implementa",OpenAlex,https://openalex.org/W7128798868,doi
+Impacts of Generative AI on Agile Teams' Productivity: A Multi-Case Longitudinal Study,OpenAlex,https://openalex.org/W7129402832,exact_title
+Modern Approaches To Enterprise Cloud And Network Engineering,OpenAlex,https://openalex.org/W7129292551,exact_title
+Unveiling the Role of ChatGPT in Software Development: Insights from Developer–ChatGPT Int,OpenAlex,https://openalex.org/W7130646055,doi
+Scalable AIOPs: A Framework for Lightweight Observability and Anomaly Detection in Large-S,OpenAlex,https://openalex.org/W7154973602,doi
+Federated Learning-Based LLMs for Privacy-Aware Cyber Threat Intelligence,OpenAlex,https://openalex.org/W7163884428,doi
+Examining Software Engineering Practices in the Pre-AI and Post-AI ERA,OpenAlex,https://openalex.org/W7147122712,doi
+The Effects of Generative AI on High Skilled Work: Evidence from Three Field Experiments w,OpenAlex,https://openalex.org/W7131867455,exact_title
+Autonomous Threat Mitigation Anomaly Detection in Cloud Environments: A Review of Machine ,OpenAlex,https://openalex.org/W7153996098,doi
+Intelligent Code Analysis and Automated Testing Technologies for Power Grid Software Syste,OpenAlex,https://openalex.org/W7160914072,doi
+Resilience in Ambient Multi-Agent LLMs via Decentralized Bio-Autonomic Control and Immune-,OpenAlex,https://openalex.org/W7139113669,exact_title
+ML-Powered Root Cause Analysis and Automated Remediation for Java Microservices,OpenAlex,https://openalex.org/W7138342187,exact_title
+Agentic Pipelines in Embedded Software Engineering: Emerging Practices and Challenges,OpenAlex,https://openalex.org/W7167017476,doi
+ML-Powered Root Cause Analysis and Automated Remediation for Java Microservices,OpenAlex,https://openalex.org/W7138839931,exact_title
+The Supervision Paradox: AI Capability Growth Necessitates Usage Contraction in High-Loss ,OpenAlex,https://openalex.org/W7140167826,exact_title
+Agentic Code Review: A Multi-Agent Framework with Meta-Cognitive Reflection and Human-in-t,OpenAlex,https://openalex.org/W7163649391,doi
+"Replication package for - “Go Home Copilot, You’re Drunk”: Understanding Developer Respons",OpenAlex,https://openalex.org/W7141429039,fuzzy_title
+The Supervision Paradox: AI Capability Growth Necessitates Usage Contraction in High-Loss ,OpenAlex,https://openalex.org/W7143297215,exact_title
+The Supervision Paradox: AI Capability Growth Necessitates Usage Contraction in High-Loss ,OpenAlex,https://openalex.org/W7144328878,exact_title
+Securing the Boundary: Trust Context Separation in Privileged AI Agent Systems,OpenAlex,https://openalex.org/W7152742545,exact_title
+Product Manager Practices for Delegating Work to Generative AI: “Accountability must not b,OpenAlex,https://openalex.org/W4416368797,doi
+Role and Identity Work of Software Engineering Professionals in the Generative AI Era,OpenAlex,https://openalex.org/W7131119722,doi
+Tailoring Software Engineering Generative AI Agents to Company Standards and Developers’ P,OpenAlex,https://openalex.org/W7211985814,doi
+Human-Centered AI for Software Engineering,OpenAlex,https://openalex.org/W7212015593,doi
+Aligning GenAI Use in Software Engineering Education and Practice: A Three-Layer Framework,OpenAlex,https://openalex.org/W7212083974,doi
+AIDev: Studying AI Coding Agents on GitHub,OpenAlex,https://openalex.org/W7128614434,doi
+EcoAssist: Embedding Sustainability into AI-Assisted Frontend Development,OpenAlex,https://openalex.org/W7151729955,doi
+The Competence Crisis: A Design Fiction on AI-Assisted Research in Software Engineering,OpenAlex,https://openalex.org/W7125974689,doi
+"Generative AI Integration and RAG-Based Enterprise Tooling: Architectures, Techniques, and",OpenAlex,https://openalex.org/W7171257378,exact_title
+CASE STUDY THE RIVERA PROTOCOL Forensic Integrity and the Human Firewall in Generative AI ,OpenAlex,https://openalex.org/W7154913826,exact_title
+ENCO: Deploying Production-Scale Engineering Copilots,OpenAlex,https://openalex.org/W4405253854,doi
+Human–AI Collaboration as Critical Digital Infrastructure: Hybrid Impact on Enterprise Ope,OpenAlex,https://openalex.org/W7160230948,exact_title
+Intelligent Platform Engineering: Leveraging LLM-Driven Operational Automation for Autonom,OpenAlex,https://openalex.org/W7171143098,exact_title
+Integrating the AI-Enterprise Resource Planning (ERP) in the Free Meal Program: Current Si,OpenAlex,https://openalex.org/W7164483132,doi
+Between Policy and Practice: GenAI Adoption in Agile Software Development Teams,OpenAlex,https://openalex.org/W7169872492,exact_title
+"A Systematic Review of Generative AI Applications in Process Mining: Techniques, Challenge",OpenAlex,https://openalex.org/W7163944622,doi
+Introduction: Reimagining Cloud Computing in the Age of AI and Sustainability,OpenAlex,https://openalex.org/W7162136246,doi
+Perception and Acceptance of Generative AI Tools in Software Engineering Education,OpenAlex,https://openalex.org/W7220847455,doi
+MAStitch: Unifying Local and Global Perspectives for Anomaly Detection in Multi-Agent Syst,OpenAlex,https://openalex.org/W7162245676,doi
+ADOPTION READINESS AND PERCEIVED RELIABILITY OF GENERATIVE AI TOOLS IN SOFTWARE DEVELOPMEN,OpenAlex,https://openalex.org/W7163148013,exact_title
+"Intelligent Software Platforms: Bridging Generative AI, Distributed Systems, and Enterpris",OpenAlex,https://openalex.org/W7165797308,exact_title
+Ex-ASE 2025: The 1st International Workshop on ExplainableAutomated Software Engineering,OpenAlex,https://openalex.org/W7163385472,doi
+TRANSFORMING CODE: EVALUATING THE IMPACT OF GENERATIVE AI ON SOFTWARE ENGINEERING PRODUCTI,OpenAlex,https://openalex.org/W7164121664,exact_title
+Agentic Much? Adoption of Coding Agents on GitHub,OpenAlex,https://openalex.org/W7166068405,doi
+A CiteSpace-Based Visual Analysis of Ethics and Value-Oriented Education in Computing and ,OpenAlex,https://openalex.org/W7224002059,doi
+SupportAI: A Multimodal AI Platform for Clinical Decision Support,OpenAlex,https://openalex.org/W7171514606,doi
+AgentReputation: A Decentralized Agentic AI Reputation Framework,OpenAlex,https://openalex.org/W7160333252,doi
+Causal Software Engineering: A Vision and Roadmap,OpenAlex,https://openalex.org/W7160383870,doi
+The Fast and Spurious: Developer Productivity with GenAI,OpenAlex,https://openalex.org/W7169591074,doi
+Lifecycle-Aware GenAI Assistance with MCP via Context Refinement Loops: A Reference Archit,OpenAlex,https://openalex.org/W7169618769,doi
+"Engagement in Code Review: Emotional, Behavioral, and Cognitive Dimensions in Peer vs. LLM",OpenAlex,https://openalex.org/W4417142157,doi
+"Engagement in Code Review: Emotional, Behavioral, and Cognitive Dimensions in Peer vs. LLM",OpenAlex,https://openalex.org/W7168347234,doi
+An Empirical Study of Policy-as-Code Adoption in Open-Source Software Projects,OpenAlex,https://openalex.org/W7169774833,exact_title
+"Exploring Dependence, Overreliance, and Addiction Related Behaviors Associated with Large ",OpenAlex,https://openalex.org/W7201839223,exact_title
+LLM4Log: A Systematic Review of Large Language Model-based Log Analysis,OpenAlex,https://openalex.org/W7155029538,doi
+Enterprise AI Operations in Healthcare IT Infrastructure,OpenAlex,https://openalex.org/W7213271221,exact_title
+ExplainBench: Evaluating Code Explanations from Agents,OpenAlex,https://openalex.org/W7171845334,doi
+Closed-World Trustworthy Copilots for Legal and Regulatory Text,OpenAlex,https://openalex.org/W7220947319,doi
+Investigating Explainability of Generative AI for Code through Scenario-based Design,arXiv,2202.04903v1,exact_title
+CodeTF: One-stop Transformer Library for State-of-the-art Code LLMs,arXiv,2306.00029v2,arxiv_id
+Generative Artificial Intelligence for Software Engineering -- A Research Agenda,arXiv,2310.18648v1,arxiv_id
+The Transformative Influence of LLMs on Software Development & Developer Productivity,arXiv,2311.16429v2,exact_title
+Leveraging Large Language Models to Boost Dafny’s Developers Productivity,arXiv,2401.00963v1,fuzzy_title
+Code Review Automation: Strengths and Weaknesses of the State of the Art,arXiv,2401.05136v1,exact_title
+PeaTMOSS: A Dataset and Initial Analysis of Pre-Trained Models in Open-Source Software,arXiv,2402.00699v1,exact_title
+Bugs in large language models generated code: an empirical study,arXiv,2403.08937v2,exact_title
+Large Language Model for Vulnerability Detection and Repair: Literature Review and the Roa,arXiv,2404.02525v3,exact_title
+Beyond Code Generation: An Observational Study of ChatGPT Usage in Software Engineering Pr,arXiv,2404.14901v2,exact_title
+Automatic Programming: Large Language Models and Beyond,arXiv,2405.02213v2,exact_title
+Exploring the Evidence-Based SE Beliefs of Generative AI Tools,arXiv,2407.13900v5,exact_title
+Vulnerability Handling of AI-Generated Code - Existing Solutions and Open Challenges,arXiv,2408.08549v1,doi
+What Guides Our Choices? Modeling Developers' Trust and Behavioral Intentions Towards Gena,arXiv,2409.04099v2,exact_title
+"Motivations, Challenges, Best Practices, and Benefits for Bots and Conversational Agents i",arXiv,2409.11864v2,doi
+Are Large Language Models Memorizing Bug Benchmarks?,arXiv,2411.13323v3,exact_title
+ENCO: Deploying Production-Scale Engineering Copilots,arXiv,2412.06099v3,doi
+Human and Machine: How Software Engineers Perceive and Engage with AI-Assisted Code Review,arXiv,2501.02092v1,exact_title
+How Developers Interact with AI: A Taxonomy of Human-AI Collaboration in Software Engineer,arXiv,2501.08774v2,exact_title
+Code Readability in the Age of Large Language Models: An Industrial Case Study from Atlass,arXiv,2501.11264v3,exact_title
+Analysis of Student-LLM Interaction in a Software Engineering Project,arXiv,2502.01273v1,exact_title
+Bridging HCI and AI Research for the Evaluation of Conversational SE Assistants,arXiv,2502.07956v1,exact_title
+Generative AI and Empirical Software Engineering: A Paradigm Shift,arXiv,2502.08108v2,arxiv_id
+"The Role of GitHub Copilot on Software Development: A Perspective on Productivity, Securit",arXiv,2502.13199v2,arxiv_id
+Benchmarking Large Language Models for Multi-Language Software Vulnerability Detection,arXiv,2503.01449v1,arxiv_id
+Novice Developers’ Perspectives on Adopting LLMs for Software Development: A Systematic Li,arXiv,2503.07556v2,exact_title
+Mapping the Trust Terrain: LLMs in Software Engineering - Insights and Perspectives,arXiv,2503.13793v2,exact_title
+"Enabling Global, Human-Centered Explanations for LLMs: From Tokens to Interpretable Code a",arXiv,2503.16771v3,doi
+"Integrating LLMs in Software Engineering Education: Motivators, Demotivators, and a Roadma",arXiv,2503.22238v1,exact_title
+Foundation Models for Software Engineering of Cyber-Physical Systems: The Road Ahead,arXiv,2504.04630v3,exact_title
+Code Generation with Small Language Models: A Codeforces-Based Study,arXiv,2504.07343v2,exact_title
+Risk Assessment Framework for Code LLMs via Leveraging Internal States,arXiv,2504.14640v1,doi
+Paradigm shift on Coding Productivity Using GenAI,arXiv,2504.18404v1,arxiv_id
+A Systematic Literature Review of Parameter-Efficient Fine-Tuning for Large Code Models,arXiv,2504.21569v3,exact_title
+AKD : Adversarial Knowledge Distillation For Large Language Models Alignment on Coding tas,arXiv,2505.06267v1,arxiv_id
+Unveiling the Role of ChatGPT in Software Development: Insights from Developer–ChatGPT Int,arXiv,2505.03901v4,fuzzy_title
+Contamination Means Overestimation? A Fine-Grained Empirical Study in Code Intelligence,arXiv,2506.02791v4,exact_title
+Get on the Train or be Left on the Station: Using LLMs for Software Engineering Research,arXiv,2506.12691v1,exact_title
+Understanding Software Engineering Agents: A Study of Thought-Action-Result Trajectories,arXiv,2506.18824v2,exact_title
+Using Generative AI in Software Design Education: An Experience Report,arXiv,2506.21703v1,arxiv_id
+InferLog: Accelerating LLM Inference for Online Log Parsing via ICL-oriented Prefix Cachin,arXiv,2507.08523v3,doi
+The Rise of AI Teammates in Software Engineering (SE) 3.0: How Autonomous Coding Agents Ar,arXiv,2507.15003v1,exact_title
+How Software Engineers Engage with AI: A Pragmatic Workflow,arXiv,2507.17930v2,arxiv_id
+Multimodal Behavioral Patterns Analysis with Eye-Tracking and LLM-Based Reasoning,arXiv,2507.18252v1,exact_title
+"""Maybe We Need Some More Examples:"" Individual and Team Drivers of Developer GenAI Tool Us",arXiv,2507.21280v1,exact_title
+A Systematic Literature Review on Detecting Software Vulnerabilities with Large Language M,arXiv,2507.22659v2,doi
+Safeguarding Generative AI Applications in Preclinical Imaging through Hybrid Anomaly Dete,arXiv,2508.07923v1,exact_title
+Foundational Design Principles and Patterns for Building Robust and Adaptive GenAI-Native ,arXiv,2508.15411v3,exact_title
+From Checking to Sensemaking: A Caregiver-in-the-Loop Framework for AI-Assisted Task Verif,arXiv,2508.18267v3,arxiv_id
+Integrating Large Language Models in Software Engineering Education: A Pilot Study through,arXiv,2509.04877v1,exact_title
+Evolution of Programmers' Trust in Generative AI Programming Assistants,arXiv,2509.13253v1,exact_title
+Product Manager Practices for Delegating Work to Generative AI: “Accountability must not b,arXiv,2510.02504v1,exact_title
+Leveraging Large Language Models for Cybersecurity Risk Assessment - A Case from Forestry ,arXiv,2510.06343v2,exact_title
+Model-Assisted and Human-Guided: Perceptions and Practices of Software Professionals Using,arXiv,2510.09058v1,exact_title
+How students use generative AI for software testing: An observational study,arXiv,2510.10551v1,exact_title
+Show Your Title! A Scoping Review on Verbalization in Software Engineering with LLM-Assist,arXiv,2510.12294v1,exact_title
+The Fast and Spurious: Developer Productivity with GenAI,arXiv,2510.24265v2,exact_title
+"LLM-as-a-Judge for Software Engineering: Literature Review, Vision, and the Road Ahead",arXiv,2510.24367v1,exact_title
+The Future of Generative AI in Software Engineering: A Vision From Industry and Academia i,arXiv,2511.01348v2,exact_title
+How Natural Language Proficiency Shapes Generative AI Code for Software Engineering Tasks,arXiv,2511.04115v1,doi
+Are We Aligned? A Preliminary Investigation of the Alignment of Responsible AI Values Betw,arXiv,2511.04157v1,exact_title
+Speed at the Cost of Quality,arXiv,2511.04427v3,doi
+"LLM-Assisted Thematic Analysis: Opportunities, Limitations, and Recommendations",arXiv,2511.14528v1,exact_title
+"A Causal Perspective on Measuring, Explaining and Mitigating Smells in LLM-Generated Code",arXiv,2511.15817v7,doi
+Large Language Models for Software Engineering: A Reproducibility Crisis,arXiv,2512.00651v1,arxiv_id
+Is Vibe Coding Safe? Benchmarking Vulnerability of Agent-Generated Code in Real-World Task,arXiv,2512.03262v4,arxiv_id
+"Engagement in Code Review: Emotional, Behavioral, and Cognitive Dimensions in Peer vs. LLM",arXiv,2512.05309v1,exact_title
+SGCR: A Specification-Grounded Framework for Trustworthy LLM Code Review,arXiv,2512.17540v2,exact_title
+Toward Explaining Large Language Models in Software Engineering Tasks,arXiv,2512.20328v1,exact_title
+Building Software by Rolling the Dice: A Qualitative Study of Vibe Coding,arXiv,2512.22418v2,exact_title
+An Empirical Study of Policy-as-Code Adoption in Open-Source Software Projects,arXiv,2601.05555v1,arxiv_id
+Between Policy and Practice: GenAI Adoption in Agile Software Development Teams,arXiv,2601.07051v1,arxiv_id
+Agentic Pipelines in Embedded Software Engineering: Emerging Practices and Challenges,arXiv,2601.10220v1,arxiv_id
+On Autopilot? An Empirical Study of Human–AI Teaming and Review Practices in Open Source,arXiv,2601.13754v1,fuzzy_title
+Agentic Much? Adoption of Coding Agents on GitHub,arXiv,2601.18341v2,arxiv_id
+A Survey on Large Language Model Impact on Software Evolvability and Maintainability: the ,arXiv,2601.20879v1,arxiv_id
+The Competence Crisis: A Design Fiction on AI-Assisted Research in Software Engineering,arXiv,2601.19628v1,exact_title
+From Horizontal Layering to Vertical Integration: A Comparative Study of the AI-Driven Sof,arXiv,2601.22667v1,arxiv_id
+Agent Skills: A Data-Driven Analysis of Claude Skills for Extending Large Language Model F,arXiv,2602.08004v1,arxiv_id
+AIDev: Studying AI Coding Agents on GitHub,arXiv,2602.09185v1,doi
+Impacts of Generative AI on Agile Teams' Productivity: A Multi-Case Longitudinal Study,arXiv,2602.13766v1,arxiv_id
+Role and Identity Work of Software Engineering Professionals in the Generative AI Era,arXiv,2602.18190v1,doi
+The State of Generative AI in Software Development: Insights from Literature and a Develop,arXiv,2603.16975v1,arxiv_id
+LLM4Log: A Systematic Review of Large Language Model-based Log Analysis,arXiv,2604.16359v3,exact_title
+EcoAssist: Embedding Sustainability into AI-Assisted Frontend Development,arXiv,2604.04332v1,doi
+Taking a Pulse on How Generative AI is Reshaping the Software Engineering Research Landsca,arXiv,2604.11184v1,arxiv_id
+ToxiShield: Promoting Inclusive Developer Communication through Real-Time Toxicity Filteri,arXiv,2604.14408v1,exact_title
+Carbon-Taxed Transformers: A Green Compression Pipeline for Overgrown Language Models,arXiv,2604.25903v1,doi
+Causal Software Engineering: A Vision and Roadmap,arXiv,2605.02454v1,doi
+From Code-Centric to Intent-Centric Software Engineering: A Reflexive Thematic Analysis of,arXiv,2605.11027v1,arxiv_id
+Event-B Agent: Towards LLM Agent for Formal Model Synthesis and Repair,arXiv,2605.17475v1,doi
+Human-AI Collaboration and the Transformation of Software Engineering Work,arXiv,2606.03394v1,arxiv_id
+"AI Writes Code, Humans Pay the Debt. An Empirical Study on the Sustainability and Evolutio",arXiv,2609.04208v1,exact_title
+Acoda: Adversarial Code Obfuscation for Defending against LLM-based Analysis,arXiv,2606.11755v1,exact_title
+Prompt Quality and Pull Request Outcomes: A Stage-Based Empirical Study of LLM-Assisted De,arXiv,2606.19644v1,arxiv_id
+Implementing GenAI-Supported Learning in Software Engineering and Computer Science Educati,arXiv,2606.27398v1,arxiv_id
+MicroAgent: Context-Augmented Multi-agent Framework for Automatic Microservice Decompositi,arXiv,2606.29742v2,exact_title
+"Faster AI, Uneven Frontier: Rapid Crossings, a Jagged Frontier, and the Repositioning of H",arXiv,2607.12125v1,arxiv_id
+AI-Conducted Interviews in Empirical Software Engineering: An Experience Report,arXiv,2607.14452v1,arxiv_id
+GUEST: Preliminary Guidelines for Using and Evaluating GenAI Tools to Support Systematic L,arXiv,2607.24991v2,arxiv_id
+Authoring Agent Skills: A Software-Engineering Approach,arXiv,2607.25032v1,arxiv_id
+ExplainBench: Evaluating Code Explanations from Agents,arXiv,2607.26451v1,exact_title
+ACEM: A Cost Estimation Model for Agentic Software Engineering,arXiv,2608.02582v2,arxiv_id
+"Exploring Dependence, Overreliance, and Addiction Related Behaviors Associated with Large ",arXiv,2608.05561v1,arxiv_id
+Trustworthy RAG: An Evaluation Agent for Detecting Misinformation and Knowledge Poisoning ,arXiv,2608.21095v1,arxiv_id
+"Towards Actionable Visualization: Ten Years Later, What Generative AI Changes and What It ",arXiv,2608.22151v1,arxiv_id
+On Behavioral Alignment of Model-Code and Human-Code Understandability via Behavioral Prox,arXiv,2609.26101v1,doi
+The Psychological Costs of Artificial Intelligence Adoption in Software Engineering,arXiv,2609.03456v1,arxiv_id
+Generative AI for trustworthy systems - Towards a health check model,arXiv,2609.10595v1,arxiv_id
+Beyond Correctness: How Novice Software Engineering Students Exercise Oversight of Generat,arXiv,2610.32118v2,arxiv_id

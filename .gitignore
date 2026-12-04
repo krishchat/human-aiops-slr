@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+~$*.xlsx
+# Working-layout folders the scripts write to; they hold publishers' PDFs and full texts, which are not redistributed
+data/
+outputs/

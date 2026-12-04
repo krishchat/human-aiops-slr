@@ -1,0 +1,156 @@
+ID,What,Change
+S0070,snowball title/abstract,exclude (E2 at title) -> full text
+R0038,title/abstract,exclude (E2 at title) -> full text
+R1537,title/abstract,exclude (E5 at abstract) -> full text
+R0866,title/abstract,exclude (E2 at abstract) -> full text
+R0122,title/abstract,exclude (E2 at abstract) -> full text
+R1572,title/abstract,exclude (E2 at abstract) -> full text
+S0062,snowball title/abstract,exclude (E5 at abstract) -> full text
+R1251,title/abstract,exclude (E2 at abstract) -> full text
+R1523,title/abstract,exclude (E4 at abstract) -> full text
+R0449,title/abstract,exclude (E2 at abstract) -> full text
+R0453,title/abstract,exclude (E4 at abstract) -> full text
+R0517,title/abstract,exclude (E2 at abstract) -> full text
+R0548,title/abstract,exclude (E2 at abstract) -> full text
+R0609,title/abstract,exclude (E2 at abstract) -> full text
+R0820,title/abstract,exclude (E5 at abstract) -> full text
+R1153,title/abstract,exclude (E2 at abstract) -> full text
+S0042,snowball title/abstract,exclude (E2 at abstract) -> full text
+S0052,snowball title/abstract,exclude (E2 at abstract) -> full text
+R1008,title/abstract code,E1 -> E5
+R0141,title/abstract code,E2 -> E3
+R0206,title/abstract code,E3 -> E2
+R0360,title/abstract code,E5 -> E2
+R0378,title/abstract code,E2 -> E4
+R0746,title/abstract code,E5 -> E2
+R0792,title/abstract code,E5 -> E2
+R0888,title/abstract code,E5 -> E1
+R0909,title/abstract code,E2 -> I1
+R0970,title/abstract code,E5 -> E4
+R1142,title/abstract code,E5 -> E4
+R1180,title/abstract code,E5 -> E4
+R1194,title/abstract code,E5 -> E1
+R1209,title/abstract code,E5 -> E1
+R1210,title/abstract code,E5 -> E1
+R1218,title/abstract code,E5 -> E4
+R1486,title/abstract code,E5 -> E4
+R1525,title/abstract code,E5 -> E4
+S0077,title/abstract code,E8 -> E6
+S0093,title/abstract code,E2 -> I1
+S0120,title/abstract code,E2 -> E3
+S0139,title/abstract code,E2 -> I1
+R0846,full text,exclude E5 -> exclude E4
+R0916,full text,exclude E5 -> include
+R1536,full text,include  -> exclude I5
+S0133,full text,exclude E5 -> exclude E3
+R0737,full text,not retrieved  -> exclude E6
+S0113,full text,not retrieved  -> include
+S0152,full text,not retrieved  -> include
+R0949,full text,not retrieved  -> exclude E4
+R1098,full text,not retrieved  -> exclude E6
+S0157,full text,not retrieved  -> include
+R0038,full text,new  -> exclude E3
+R0122,full text,new  -> include
+R0866,full text,new  -> exclude E6
+R1251,full text,new  -> include
+R1523,full text,new  -> include
+R1572,full text,new  -> include
+S0062,full text,new  -> include
+S0070,full text,new  -> include
+R1537,full text,new  -> include
+R0449,full text,new  -> include
+R0453,full text,new  -> include
+R0517,full text,new  -> include
+R0548,full text,new  -> include
+R0609,full text,new  -> include
+R0820,full text,new  -> include
+R1153,full text,new  -> not retrieved
+S0042,full text,new  -> include
+S0052,full text,new  -> include
+S0152,full text,include  -> exclude I5
+R0007,extraction Venue / type,corrected
+R0018,extraction Reported effect,corrected
+R0018,extraction Venue / type,corrected
+R0020,extraction Venue / type,corrected
+R0034,extraction Venue / type,corrected
+R0089,extraction Reported effect,corrected
+R0089,extraction Venue / type,corrected
+R0095,extraction Setting / participants,corrected
+R0125,extraction Venue / type,corrected
+R0157,extraction Reported effect,corrected
+R0433,extraction Venue / type,corrected
+R0755,extraction Human-centered finding,corrected
+R1129,extraction Setting / participants,corrected
+R1427,extraction Human-centered finding,corrected
+R1475,extraction Human-centered finding,corrected
+R1485,extraction Human-centered finding,corrected
+R1487,extraction Venue / type,corrected
+R1492,extraction Venue / type,corrected
+R1496,extraction Human-centered finding,corrected
+R1515,extraction DOI / arXiv,corrected
+R1515,extraction Venue / type,corrected
+S0013,extraction Human-centered finding,corrected
+S0018,extraction Human-centered finding,corrected
+S0037,extraction Venue / type,corrected
+S0058,extraction Venue / type,corrected
+S0060,extraction Venue / type,corrected
+S0068,extraction Venue / type,corrected
+S0069,extraction Human-centered finding,corrected
+S0085,extraction Setting / participants,corrected
+S0096,extraction Setting / participants,corrected
+S0131,extraction Venue / type,corrected
+S0135,extraction Venue / type,corrected
+S0150,extraction Human-centered finding,corrected
+R0449,drafted Setting / participants,corrected in author check
+R0453,drafted Q5,corrected in author check
+R0453,drafted Full reference,corrected in author check
+R0517,drafted Human-centered finding,corrected in author check
+R0609,drafted Setting / participants,corrected in author check
+R0609,drafted Q3,corrected in author check
+R0609,drafted Q5,corrected in author check
+R0820,drafted AI capability,corrected in author check
+R0820,drafted Setting / participants,corrected in author check
+S0042,drafted Full reference,corrected in author check
+S0052,drafted Q4,corrected in author check
+R0014,appraisal Outcomes,-> VERIFY+TRUST+PERCEIVED
+R0014,appraisal Q3,-> P
+R0014,appraisal Q4,-> P
+R0014,appraisal Q5,-> N
+R0014,appraisal Q6,-> N
+R0027,appraisal Q3,-> Y
+R0027,appraisal Q4,-> Y
+R0027,appraisal Q5,-> Y
+R0034,appraisal Q3,-> P
+R0034,appraisal Q4,-> Y
+R0034,appraisal Q5,-> P
+R0034,appraisal Setting,-> COMPANY
+R0046,appraisal Setting,-> COMPANY
+R0089,appraisal Outcomes,-> ACTIVITY+SPEED
+R0125,appraisal Population,-> MIXED
+R0146,appraisal Q6,-> N
+R0154,appraisal Q3,-> Y
+R0154,appraisal Q4,-> P
+R0154,appraisal Q5,-> P
+R0189,appraisal Q4,-> Y
+R0189,appraisal Q5,-> Y
+R0227,appraisal Q4,-> Y
+R0372,appraisal Q5,-> Y
+R0372,appraisal Regulated,-> Y
+R0433,appraisal Q6,-> N
+R0495,appraisal Q3,-> Y
+R1129,appraisal Population,-> MIXED
+S0013,appraisal Setting,-> LAB
+S0018,appraisal Q6,-> N
+S0020,appraisal Q6,-> N
+S0025,appraisal Q6,-> N
+S0029,appraisal Q6,-> N
+S0035,appraisal Q6,-> N
+S0041,appraisal Q6,-> N
+S0045,appraisal Q5,-> Y
+S0045,appraisal Q6,-> N
+S0059,appraisal Q6,-> N
+S0085,appraisal Design,-> MIX
+S0107,appraisal Q5,-> N
+S0119,appraisal Q6,-> N
+S0125,appraisal Q6,-> P
+S0147,appraisal Setting,-> ONLINE
